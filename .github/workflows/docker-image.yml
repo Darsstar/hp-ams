@@ -28,7 +28,7 @@ jobs:
     # Could also consider this one: https://github.com/marketplace/actions/build-and-push-docker-images
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       # Login against the Docker registry
       # https://github.com/docker/login-action
